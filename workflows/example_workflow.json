@@ -1,0 +1,33 @@
+{
+  "id": "example-workflow-001",
+  "name": "Example Workflow",
+  "description": "Example workflow for HiperAGI",
+  "version": "1.0.0",
+  "enabled": true,
+  "steps": [
+    {
+      "id": "step-1",
+      "name": "Initialize",
+      "action": "initialize",
+      "type": "system"
+    },
+    {
+      "id": "step-2",
+      "name": "Process",
+      "action": "process",
+      "type": "agent"
+    },
+    {
+      "id": "step-3",
+      "name": "Complete",
+      "action": "complete",
+      "type": "system"
+    }
+  ],
+  "triggers": [
+    "manual",
+    "scheduled",
+    "event"
+  ],
+  "agents": ["moltbot"]
+}

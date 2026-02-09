@@ -1,0 +1,42 @@
+{
+  "name": "zapi-webhook-server",
+  "version": "1.0.0",
+  "description": "Z-API Webhook Server with Express, SQLite and PM2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop zapi-webhook",
+    "pm2:restart": "pm2 restart zapi-webhook",
+    "pm2:logs": "pm2 logs zapi-webhook",
+    "pm2:status": "pm2 status",
+    "pm2:delete": "pm2 delete zapi-webhook"
+  },
+  "keywords": [
+    "zapi",
+    "webhook",
+    "whatsapp",
+    "express",
+    "sqlite",
+    "pm2"
+  ],
+  "author": "Romário Santos Carnero",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.5",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.4",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

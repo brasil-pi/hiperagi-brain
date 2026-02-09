@@ -1,0 +1,25 @@
+Moltbot recebeu: 'moltbot, como voce pode se conectar ao WhatsApp?'
+
+Excelente pergunta! Para me conectar ao WhatsApp, preciso de:
+
+1. **Z-API Integration**
+   - Configurar a chave de API da Z-API
+   - Definir WHATSAPP_TOKEN no arquivo .env
+   - Conectar a instância do WhatsApp Business
+
+2. **Configuração no agent.json**
+   - Adicionar 'whatsapp' à lista de canais habilitados
+   - Configurar webhooks para receber mensagens
+
+3. **Credenciais Necessárias**
+   - API Key da Z-API (já disponível como variável de ambiente)
+   - Número de telefone do WhatsApp Business
+   - Token de autenticação
+
+4. **Passos de Implementação**
+   - Editar ~/hiperagi/agents/moltbot/config/.env
+   - Adicionar: WHATSAPP_TOKEN=seu_token_aqui
+   - Reiniciar o gateway do moltbot
+   - Testar conexão com mensagem de teste
+
+Estou pronto para processar mensagens do WhatsApp assim que as credenciais forem configuradas!

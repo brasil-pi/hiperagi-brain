@@ -1,0 +1,21 @@
+{
+  "name": "moltbot-gateway",
+  "version": "1.0.0",
+  "description": "MoltBot Agêntico Gateway com capacidade de auto-modificação",
+  "main": "gateway.js",
+  "scripts": {
+    "start": "node gateway.js",
+    "dev": "nodemon gateway.js"
+  },
+  "keywords": ["moltbot", "ai", "agent", "whatsapp"],
+  "author": "Romário Santos Carnero",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

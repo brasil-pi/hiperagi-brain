@@ -1,0 +1,16 @@
+{
+  "id": "example-skill-001",
+  "name": "Example Skill",
+  "description": "Example skill for HiperAGI",
+  "version": "1.0.0",
+  "enabled": true,
+  "type": "utility",
+  "actions": [
+    {
+      "name": "execute",
+      "description": "Execute the skill"
+    }
+  ],
+  "requirements": [],
+  "agents": ["moltbot"]
+}

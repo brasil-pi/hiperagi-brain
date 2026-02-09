@@ -1,0 +1,29 @@
+# Credenciais e secrets
+.env
+*.env
+**/config/.env
+**/config/z_api_config.env
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# Banco de dados
+*.db
+*.db-shm
+*.db-wal
+
+# Cache
+__pycache__/
+*.pyc
+.cache/
+
+# Temporários
+*.tmp
+*.temp
+.DS_Store

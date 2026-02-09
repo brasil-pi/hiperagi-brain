@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "id": "moltbot-001",
+    "name": "Moltbot",
+    "type": "autonomous",
+    "version": "1.0.0",
+    "description": "Autonomous agent for HiperAGI project",
+    "enabled": true
+  },
+  "gateway": {
+    "port": 18789,
+    "host": "0.0.0.0",
+    "protocol": "http",
+    "logLevel": "info"
+  },
+  "capabilities": {
+    "messaging": true,
+    "automation": true,
+    "learning": true,
+    "memory": true,
+    "workflows": true,
+    "skills": true
+  },
+  "paths": {
+    "home": "~/hiperagi/agents/moltbot",
+    "data": "~/hiperagi/agents/moltbot/data",
+    "workspace": "~/hiperagi/agents/moltbot/workspace",
+    "skills": "~/hiperagi/agents/moltbot/skills",
+    "workflows": "~/hiperagi/agents/moltbot/workflows",
+    "logs": "~/hiperagi/agents/moltbot/logs"
+  },
+  "shared": {
+    "skills": "~/hiperagi/skills",
+    "workflows": "~/hiperagi/workflows",
+    "data": "~/hiperagi/data"
+  },
+  "models": {
+    "default": "gpt-4",
+    "fallback": "gpt-3.5-turbo",
+    "reasoning": "claude-3-opus"
+  },
+  "channels": {
+    "enabled": [],
+    "available": [
+      "telegram",
+      "whatsapp",
+      "discord",
+      "slack",
+      "googlechat",
+      "signal",
+      "imessage",
+      "teams",
+      "matrix",
+      "zalo",
+      "webchat"
+    ]
+  },
+  "memory": {
+    "enabled": true,
+    "type": "persistent",
+    "retention": 30,
+    "learning": true
+  },
+  "logging": {
+    "level": "info",
+    "format": "json",
+    "retention": 30
+  }
+}
